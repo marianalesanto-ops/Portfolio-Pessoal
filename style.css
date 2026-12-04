@@ -267,11 +267,13 @@ h1, h2 {
     flex-shrink: 0;
 }
 
+.barra-janela h1,
 .barra-janela h3 {
     margin: 0;
     padding: 0;
     border: none;
     font-size: 0.95rem;
+    color: #222222;
 }
 
 .bolinha {
