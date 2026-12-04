@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio de Mari</title>
+    <link rel="stylesheet" href="./style.css" >
+</head>
+
+<body>
+    <header class="cabecalho">
+        <div class="logo" data-i18n="logo_titulo">Portfólio de Mari</div>
+        <nav class="menu">
+            <a href="index.html" data-i18n="nav_inicio">Início</a>
+            <a href="sobre.html" data-i18n="nav_sobre">Sobre</a>
+            <a href="projetos.html" data-i18n="nav_projetos">Projetos</a>
+            <a href="contatos.html" data-i18n="nav_contatos">Contatos</a>
+            <button id="btn-idioma" onclick="alternarIdioma()" class="btn-idioma">
+                🌐 EN
+            </button>
+        </nav>
+    </header>
+
+<div class="janela-terminal">
+    <div class="barra-terminal">
+        <span class="titulo-terminal">hello.py — bash</span>
+    </div>
+    <img src="img/hello-portfolio-banner.gif" alt="Banner animado" class="gif-terminal">
+</div>
+
+    <div class="cartoes">
+        <div class="cartao-navegacao cartao-navegacao-dois">
+            <div class="barra-janela">
+                <div class="grupo-bolinhas">
+                    <span class="bolinha vermelha"></span>
+                    <span class="bolinha amarela"></span>
+                    <span class="bolinha verde"></span>
+                </div>
+                <h3 data-i18n="titulo_quem_sou">Quem sou eu?</h3>
+            </div>
+
+            <div class="conteudo-sobre">
+                <img src="img/eu.png" alt="Foto de Mariana" class="foto-perfil">
+                
+                <div class="texto-sobre">
+                    <p data-i18n="bio_1">· Me chamo Mariana Santo e atualmente estou cursando o primeiro período de Ciência da Computação na CESAR School.</p>
+                    <p data-i18n="bio_2"> · Sempre tive muita curiosidade pelo processo de criação de jogos e por entender como os computadores funcionam.</p>
+                    <p data-i18n="bio_3"> · Até o momento, desenvolvi uma boa base em Python, JavaScript, C++ (voltado para o Arduino), HTML e CSS.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="cartao-navegacao">
+            <div class="barra-janela">
+                <div class="grupo-bolinhas">
+                    <span class="bolinha vermelha"></span>
+                    <span class="bolinha amarela"></span>
+                    <span class="bolinha verde"></span>
+                </div>
+                <h3 data-i18n="titulo_jogos">Jogos</h3>
+            </div>
+
+            <p><i data-i18n="sub_jogos"> Meus favoritos: </i></p>
+            <p class="item-ferramenta">
+                Valorant <span>🎯</span>
+            </p>
+
+            <p class="item-ferramenta">
+                Minecraft <span>⛏️</span>
+            </p>
+
+            <p class="item-ferramenta">
+                Overwatch <span>🛡️</span>
+            </p>
+
+            <p class="item-ferramenta">
+                Project Sekai <span>🎵</span>
+            </p>
+        </div> 
+    </div> 
+
+    <div class="cartoes"> 
+        <div class="cartao-navegacao cartao-navegacao-dois">
+            <div class="barra-janela">
+                <div class="grupo-bolinhas">
+                    <span class="bolinha vermelha"></span>
+                    <span class="bolinha amarela"></span>
+                    <span class="bolinha verde"></span>
+                </div>
+                <h3 data-i18n="titulo_playlist">Minha Playlist</h3>
+            </div>
+
+            <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/7lQNSN9fnpnHx8fd7UC7Tx?utm_source=generator&si=8f47b2f0c1c14bac" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </div>
+
+        <div class="cartao-navegacao">
+            <div class="barra-janela">
+                <div class="grupo-bolinhas">
+                    <span class="bolinha vermelha"></span>
+                    <span class="bolinha amarela"></span>
+                    <span class="bolinha verde"></span>
+                </div>
+                <h3 data-i18n="titulo_hobbies">Meus Hobbies</h3>
+            </div>
+            <p><i data-i18n="sub_hobbies">Meus passatempos: </i></p>
+
+            <p class="item-ferramenta">
+                <span data-i18n="hob_musica">Ouvir música</span> <span>🎧</span>
+            </p>
+
+            <p class="item-ferramenta">
+                <span data-i18n="hob_volei">Jogar vôlei</span> <span>🏐</span>
+            </p>
+
+            <p class="item-ferramenta">
+                <span data-i18n="hob_desenhar">Desenhar</span> <span>🎨</span>
+            </p>
+
+            <p class="item-ferramenta">
+                <span data-i18n="hob_jogar">Jogar</span> <span>🎮</span>
+            </p>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

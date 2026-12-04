@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre - Portfólio da Mari</title>
+    <link rel="stylesheet" href="./style.css" >
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+<head>
+<body>
+    <header class="cabecalho">
+        <div class="logo" data-i18n="logo_titulo">Portfólio de Mari</div>
+        <nav class="menu">
+            <a href="index.html" data-i18n="nav_inicio">Início</a>
+            <a href="sobre.html" data-i18n="nav_sobre">Sobre</a>
+            <a href="projetos.html" data-i18n="nav_projetos">Projetos</a>
+            <a href="contatos.html" data-i18n="nav_contatos">Contatos</a>
+            <button id="btn-idioma" onclick="alternarIdioma()" class="btn-idioma">
+                🌐 EN
+            </button>
+        </nav>
+    </header>
+
+    <div class="cartoes">
+        <div class="cartao-navegacao">
+            <div class="barra-janela">
+                <div class="grupo-bolinhas">
+                    <span class="bolinha vermelha"></span>
+                    <span class="bolinha amarela"></span>
+                    <span class="bolinha verde"></span>
+                </div>
+                <h3 data-i18n="titulo_ferramentas">Ferramentas</h3>
+            </div>
+            <div class="opcoes-cartao">
+                <p><i data-i18n="sub_ferramentas">Algumas ferramentas do meu dia a dia: </i></p>
+                <p class="item-ferramenta">
+                    Visual Studio Code <i class="devicon-vscode-plain colored"></i>
+                </p>
+                <p class="item-ferramenta">
+                    Arduino IDE <i class="devicon-arduino-plain colored"></i> 
+                </p>
+                <p class="item-ferramenta">
+                    Figma <i class="devicon-figma-plain colored"></i>
+                </p>
+                <p class="item-ferramenta">
+                    <span>Tinkercad</span>
+                    <img src="https://cdn.simpleicons.org/tinkercad/0099FF" alt="Tinkercad">
+                </p>
+                <p class="item-ferramenta">
+                    Git Hub <i class="devicon-github-plain colored"></i>
+                </p>
+
+            </div>
+        </div>
+
+        <div class="cartao-navegacao">
+            <div class="barra-janela">
+                <div class="grupo-bolinhas">
+                    <span class="bolinha vermelha"></span>
+                    <span class="bolinha amarela"></span>
+                    <span class="bolinha verde"></span>
+                </div>
+                <h3 data-i18n="titulo_linguagens">Linguagens</h3>
+            </div>
+            <div class="opcoes-cartao">
+                <p><i data-i18n="sub_linguagens">Linguagens estudadas até o momento: </i></p>
+                <p class="item-ferramenta">
+                    Python <i class="devicon-python-plain colored"></i>
+                </p>
+                <p class="item-ferramenta">
+                    C++ <i class="devicon-cplusplus-plain colored"></i>
+                </p>
+                <p class="item-ferramenta">
+                    JavaScript <i class="devicon-javascript-plain colored"></i>
+                </p>
+                <p class="item-ferramenta">
+                    CSS <i class="devicon-css-plain colored"></i>
+                </p>
+                <p class="item-ferramenta">
+                    HTML <i class="devicon-html5-plain colored"></i>
+                </p>
+
+            </div>
+        </div>
+
+        <div class="cartao-navegacao">
+            <div class="barra-janela">
+                <div class="grupo-bolinhas">
+                    <span class="bolinha vermelha"></span>
+                    <span class="bolinha amarela"></span>
+                    <span class="bolinha verde"></span>
+                </div>
+                <h3 data-i18n="titulo_interesses">Interesses</h3>
+            </div>
+            <div class="opcoes-cartao" >
+                <p><i data-i18n="sub_interesses">Áreas de interesse: </i></p>
+                <p class="item-ferramenta" data-i18n="int_jogos">
+                    · Desenvolvimento de Jogos
+                </p>
+                <p class="item-ferramenta" data-i18n="int_cg">
+                    · Computação Gráfica
+                </p>
+                <p class="item-ferramenta" data-i18n="int_es">
+                    · Engenharia de Software
+                </p>
+                <p class="item-ferramenta" data-i18n="int_sec">
+                    · Cibersegurança
+                </p>
+                <p class="item-ferramenta" data-i18n="int_emb">
+                    · Sistemas Embarcados
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="cartoes">
+        <div class="cartao-navegacao cartao-sobre-largo">
+            <div class="barra-janela">
+                <div class="grupo-bolinhas">
+                    <span class="bolinha vermelha"></span>
+                    <span class="bolinha amarela"></span>
+                    <span class="bolinha verde"></span>
+                </div>
+                <h3 data-i18n="titulo_certificados">Certificados</h3>
+            </div>
+
+        <div class="galeria-certificados">
+            <div class="item-certificado">
+                <img src="img/certificadojs.png" alt="Certificado JavaScript Essentials 1" class="img-certificado">
+                <p class="nome-certificado">JavaScript Essentials 1</p>
+                <span class="origem-certificado">Cisco Networking Academy</span>
+            </div>
+
+            <div class="item-certificado">
+                <img src="img/certificadohardware.jpeg" alt="Certificado de Hardware" class="img-certificado">
+                <p class="nome-certificado">Computer Hardware Basics</p>
+                <span class="origem-certificado">Cisco Networking Academy</span>
+            </div>
+
+            <div class="item-certificado">
+                <img src="img/certificadogeysa.png" alt="Certificado de Gestão Ágil" class="img-certificado">
+                <p class="nome-certificado">Gestão ágil de projetos com Scrum e Kanban</p>
+                <span class="origem-certificado">Orango</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <script src="script.js"></script>
+</head>
+</body>
+</html>
